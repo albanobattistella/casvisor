@@ -128,6 +128,7 @@ export const Countries = [
   {label: "日本語", key: "ja", country: "JP", alt: "日本語"},
   {label: "한국어", key: "ko", country: "KR", alt: "한국어"},
   {label: "Русский", key: "ru", country: "RU", alt: "Русский"},
+  {label: "Italiano", key: "it", country: "IT", alt: "Italiano"},
 ];
 
 export function getLanguage() {
